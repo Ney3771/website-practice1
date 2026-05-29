@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kana Kondo — Silent Glow Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Noto+Sans+JP:wght@300;500&family=Poppins:wght@400;600&family=Cormorant+Garamond:wght@400;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+    <link rel="stylesheet" type="text/css" href="./CSS/destyle.css">
+    <link rel="stylesheet" type="text/css" href="./CSS/stylesheet.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="logo">Kana Kondo</div>
+
+      <nav class="nav-desktop">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#personality">Personal</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+
+      <!-- hamburger for mobile -->
+      <button class="openbtn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <nav class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#personality" class="mobile-link">Personal</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <div class="eyebrow">Data • Design • Hospitality</div>
+        <h1 class="hero-title">Hi, I’m Kana Kondo.<br><span class="sub">A data-driven thinker with a touch of curiosity.</span></h1>
+        <p class="lead">I am an MBA candidate in Data Analysis and a programmer-in-progress based in the U.S. I blend analytical thinking with human-centered design and hospitality experience to solve real problems.</p>
+        <div class="hero-cta">
+          <a class="btn-outline" href="#projects">See Projects</a>
+          <a class="btn-solid" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="portrait">
+          <img src="assets/portrait.jpg" alt="Kana Kondo portrait">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container noto">
+    <h3 class="section-title">About Me</h3>
+    <p>I am a Japanese international student studying MBA in Data Analysis. I enjoy programming (Python, SQL, HTML/CSS), working with data, and designing simple, beautiful interfaces. My hospitality background taught me attention to detail and a service mindset — qualities I bring into every data project.</p>
+
+    <div class="skills">
+      <div class="skill-pill">Python</div>
+      <div class="skill-pill">SQL</div>
+      <div class="skill-pill">Data Visualization</div>
+      <div class="skill-pill">HTML & CSS</div>
+      <div class="skill-pill">Figma</div>
+      <div class="skill-pill">Machine Learning</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container poppins">
+    <h3 class="section-title">Projects</h3>
+    <div class="projects-grid">
+      <article class="project">
+        <h4>Hotel Operations Analysis</h4>
+        <p>Analyzed housekeeping turnaround times and proposed an AI-enabled scheduling dashboard to reduce wasted walking time between office & rooms.</p>
+        <div class="muted-small">Python • Pandas • Tableau • SQL</div>
+      </article>
+
+      <article class="project">
+        <h4>Sales Dashboard (Course)</h4>
+        <p>Created an interactive dashboard visualizing weekly sales and customer segments for course assignment.</p>
+        <div class="muted-small">Tableau • Excel • Data Viz</div>
+      </article>
+
+      <article class="project">
+        <h4>Web Portfolio Template</h4>
+        <p>Designed and coded a responsive portfolio site using modern HTML/CSS and a Figma-first workflow.</p>
+        <div class="muted-small">HTML • CSS • Figma</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Personality -->
+  <section id="personality" class="container cormorant">
+    <h3 class="section-title">Personal Touch</h3>
+    <div class="personality">
+      <div class="person-left">
+        <div class="person-quote">"I like things that speak quietly, but deeply."</div>
+        <p>I travel, take photos, and enjoy watching how small details change a guest's experience. I believe data is powerful — but only when it helps people.</p>
+        <div class="person-tags">
+          <div class="tag">Photography</div>
+          <div class="tag">Travel</div>
+          <div class="tag">Teaching</div>
+          <div class="tag">Hospitality</div>
+        </div>
+      </div>
+      <div class="person-right">
+        <img src="assets/gesture.jpg" alt="gesture image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container roboto">
+    <h3 class="section-title">Contact</h3>
+    <div class="contact-card">
+      <p>Email: <a href="mailto:kondokana3771@gmail.com">kondokana3771@gmail.com</a></p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/kana-kondo-4b8b862a1">LinkedIn</a>
+       <!--<a href="#">GitHub</a>-->
+        <a href="/Users/kanakondo/Desktop/job huntting/resumegrad.pdf">Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="montserrat">
+    © Kana Kondo — Designed in Figma • Built by hand
+  </footer>
+
+  <!-- JS -->
+   <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
